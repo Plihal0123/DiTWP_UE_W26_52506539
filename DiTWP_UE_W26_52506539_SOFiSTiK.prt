@@ -1,0 +1,123 @@
+   *** Start: Programm Calculation - Version 2026-7.0.962
+   *** Start: Programm aqua
+   
+   SOFiSTiK 2026-7.0.962    AQUA   - GENERAL SECTIONS
+   Ausgabe auf Datei DiTWP_UE_W26_52506539_SOFiSTiK.plb
+   Projektdatenbasis DiTWP_UE_W26_52506539_SOFiSTiK.cdb -    38. Zugriff
+   Projekt: Structural Elements Definition
+   +++++ Warnung Nr. 12290 in Programm SOF_INP_CODE ; Eingabezeile:    5
+   Es existiert keine solche INI-Datei, es wird EN_199X-200X CAT: verwendet
+   RECHENZEIT          0 SEKUNDEN, TOTAL         0 SEKUNDEN
+   DATUM      2026-12-05, 18:19:56
+   
+   
+   
+    +++++    0 FEHLER UND    1 WARNUNGEN +++++
+   *** Stop : Programm aqua
+   *** Start: Programm sofimshc :  Structural Elements Definition
+   
+   SOFiSTiK 2026-7.0.962    SOFIMSHC - GEOMETRY + STRUCT
+   Ausgabe auf Datei DiTWP_UE_W26_52506539_SOFiSTiK.plb
+   Projektdatenbasis DiTWP_UE_W26_52506539_SOFiSTiK.cdb -    39. Zugriff
+   Projekt: Structural Elements Definition
+   Analyse und Zerlegung des Strukturmodells:
+   CPU-time [s]:    0.00,   geom. tolerance [m]:   0.010
+   RECHENZEIT          1 SEKUNDEN, TOTAL         1 SEKUNDEN
+   DATUM      2026-12-05, 18:19:57
+   *** Stop : Programm sofimshc
+   *** Start: Programm sofiload :  Load Definition
+   
+   SOFiSTiK 2026-7.0.962    SOFILOAD - LOAD GENERATOR
+   Ausgabe auf Datei DiTWP_UE_W26_52506539_SOFiSTiK.plb
+   Projektdatenbasis DiTWP_UE_W26_52506539_SOFiSTiK.cdb -    40. Zugriff
+   Projekt: Structural Elements Definition
+   RECHENZEIT          0 SEKUNDEN, TOTAL         0 SEKUNDEN
+   RECHENZEIT          0 SEKUNDEN, TOTAL         0 SEKUNDEN
+   DATUM      2026-12-05, 18:19:57
+   *** Stop : Programm sofiload
+   *** Start: Programm ase
+   
+   SOFiSTiK 2026-7.0.962    ASE   - ADVANCED SOLUTION ENGINE
+   Ausgabe auf Datei DiTWP_UE_W26_52506539_SOFiSTiK.plb
+   Projektdatenbasis DiTWP_UE_W26_52506539_SOFiSTiK.cdb -    41. Zugriff
+   Projekt: Structural Elements Definition
+   Lastfall     1
+   
+   Parameter des Gleichungssystems   3
+   (Sparse Direct Solver)
+   Anzahl Gleichungen              234
+   Profil                          698
+   Profil nach fill in             918
+   RECHENZEIT          0 SEKUNDEN, TOTAL         0 SEKUNDEN
+   RECHENZEIT          0 SEKUNDEN, TOTAL         0 SEKUNDEN
+   DATUM      2026-12-05, 18:19:57
+   *** Stop : Programm ase
+   *** Start: Programm maxima
+   
+   SOFiSTiK 2026-7.0.962    MAXIMA - Superposition
+   Ausgabe auf Datei DiTWP_UE_W26_52506539_SOFiSTiK.plb
+   Projektdatenbasis DiTWP_UE_W26_52506539_SOFiSTiK.cdb -    42. Zugriff
+   Projekt: Structural Elements Definition
+   RECHENZEIT          0 SEKUNDEN, TOTAL         0 SEKUNDEN
+   RECHENZEIT          0 SEKUNDEN, TOTAL         0 SEKUNDEN
+   DATUM      2026-12-05, 18:19:57
+   *** Stop : Programm maxima
+   *** Start: Programm maxima
+   
+   SOFiSTiK 2026-7.0.962    MAXIMA - Superposition
+   Ausgabe auf Datei DiTWP_UE_W26_52506539_SOFiSTiK.plb
+   Projektdatenbasis DiTWP_UE_W26_52506539_SOFiSTiK.cdb -    43. Zugriff
+   Projekt: Structural Elements Definition
+   RECHENZEIT          1 SEKUNDEN, TOTAL         1 SEKUNDEN
+   RECHENZEIT          0 SEKUNDEN, TOTAL         1 SEKUNDEN
+   DATUM      2026-12-05, 18:19:58
+   *** Stop : Programm maxima
+   *** Start: Programm aqb
+   
+   SOFiSTiK 2026-7.0.962    AQB     - DESIGN OF SECTIONS
+   Ausgabe auf Datei DiTWP_UE_W26_52506539_SOFiSTiK.plb
+   Projektdatenbasis DiTWP_UE_W26_52506539_SOFiSTiK.cdb -    44. Zugriff
+   Projekt: Structural Elements Definition
+   Arbeitsbereich          38.1 Megabyte
+   +++++ Warnung Nr. 70441 in Programm AQBDAK
+   Querschnitt 2 Rissbreite nicht einzuhalten oder keine Bewehrung im Zugbereich
+   Element 2001 X=   0.000 LF 2126 IER 101
+   +++++ Warnung Nr. 70441 in Programm AQBDAK
+   Querschnitt 2 Rissbreite nicht einzuhalten oder keine Bewehrung im Zugbereich
+   Element 2001 X=   0.000 LF 2129 IER 101
+   RECHENZEIT          0 SEKUNDEN, TOTAL         0 SEKUNDEN
+   RECHENZEIT          0 SEKUNDEN, TOTAL         0 SEKUNDEN
+   DATUM      2026-12-05, 18:19:58
+   
+   
+   
+    +++++    0 FEHLER UND    2 WARNUNGEN +++++
+   *** Stop : Programm aqb
+   *** Start: Programm wing
+   
+   SOFiSTiK 2026-7.0.962    WinGraf - Graphical Output
+   Ausgabe auf Datei DiTWP_UE_W26_52506539_SOFiSTiK.plb
+   graphics picture layer : title
+          1       1     1 : Stabelemente , Biegemoment My  LF:          1
+          1       2     1 : Stabelemente , Querkraft Vz  LF:          1
+          1       3     1 : Stabelemente , Biegemoment My  LF:          2
+          1       4     1 : Stabelemente , Querkraft Vz  LF:          2
+          2       1     1 : Stabelemente , Biegemoment My  LF:          3
+          2       2     1 : Stabelemente , Querkraft Vz  LF:          3
+          2       3     1 : Stabelemente , Biegemoment My  LF:          4
+          2       4     1 : Stabelemente , Querkraft Vz  LF:          4
+          3       1     1 : Stabelemente , Biegemoment My  LF:       2129
+          3       2     1 : Stabelemente , Biegemoment My  LF:       2130
+          3       3     1 : Stabelemente , Querkraft Vz  LF:       2125
+          3       4     1 : Stabelemente , Querkraft Vz  LF:       2126
+          4       1     1 : Stabelemente , Biegemoment My  LF:       1329
+          4       2     1 : Stabelemente , Biegemoment My  LF:       1330
+          4       3     1 : Stabelemente , Querkraft Vz  LF:       1325
+          4       4     1 : Stabelemente , Querkraft Vz  LF:       1326
+          5       1     1 : Stabelemente , Längsbewehrung Rang 1  BF:      1
+          5       2     1 : Stabelemente , Längsbewehrung Rang 2  BF:      1
+          5       3     1 : Stabelemente , Schubbewehrung (Maximum)  BF:      1
+   RECHENZEIT          0 SEKUNDEN, TOTAL         0 SEKUNDEN
+   DATUM      2026-12-05, 18:19:58
+   *** Stop : Programm wing
+   *** Ende der Berechnung!
